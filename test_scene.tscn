@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cl0rfebpql0t4"]
+
+[ext_resource type="Script" uid="uid://cl1580juh2h26" path="res://parallax_2d.gd" id="1_2nij2"]
+[ext_resource type="Texture2D" uid="uid://6krm0bl7b41c" path="res://sprites/idle.png" id="1_coq8p"]
+[ext_resource type="Texture2D" uid="uid://cc12hjwd3liej" path="res://sprites/jump.png" id="2_2nij2"]
+[ext_resource type="Texture2D" uid="uid://ddyb4yltkhb7v" path="res://sprites/platform.png" id="3_7cbxl"]
+[ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://sprites/icon.svg" id="4_8pr8v"]
+
+[node name="Node2D" type="Node2D" unique_id=1963374630]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=353643541]
+script = ExtResource("1_2nij2")
+
+[node name="Idle" type="Sprite2D" parent="Parallax2D" unique_id=1862021907]
+position = Vector2(546, 338.00012)
+scale = Vector2(0.20092593, 0.20092593)
+texture = ExtResource("1_coq8p")
+
+[node name="Jump" type="Sprite2D" parent="Parallax2D" unique_id=1653230430]
+position = Vector2(584, 393)
+texture = ExtResource("2_2nij2")
+
+[node name="Platform" type="Sprite2D" parent="Parallax2D" unique_id=1305656075]
+position = Vector2(685, 470)
+scale = Vector2(0.33425924, 0.33425927)
+texture = ExtResource("3_7cbxl")
+
+[node name="Icon" type="Sprite2D" parent="Parallax2D" unique_id=505764526]
+position = Vector2(647, 220)
+texture = ExtResource("4_8pr8v")

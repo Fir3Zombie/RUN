@@ -1,0 +1,231 @@
+[gd_scene format=3 uid="uid://cfbiyepxuhmds"]
+
+[ext_resource type="Script" uid="uid://bhstqkyycubc2" path="res://scripts/parallax_2d.gd" id="1_04qyp"]
+[ext_resource type="Texture2D" uid="uid://bfe15fosbjbf2" path="res://sprites/City Background.png" id="1_4vge2"]
+[ext_resource type="Texture2D" uid="uid://ddyb4yltkhb7v" path="res://sprites/platform.png" id="1_6e84v"]
+[ext_resource type="PackedScene" uid="uid://eq87j816vrb7" path="res://scenes/character_body_2d.tscn" id="2_4dvvg"]
+[ext_resource type="Script" uid="uid://cc5w2qv2m34lt" path="res://scripts/obsticles_2.gd" id="3_04qyp"]
+[ext_resource type="Script" uid="uid://wfo5vdnb8uo5" path="res://scenes/label.gd" id="6_j7wrs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4vge2"]
+size = Vector2(422, 1506)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rnjyy"]
+size = Vector2(28451.5, 139)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hh0fu"]
+size = Vector2(695.75, 3495)
+
+[node name="Node2D" type="Node2D" unique_id=1155000812]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=532636380]
+script = ExtResource("1_04qyp")
+
+[node name="CityBackground" type="Sprite2D" parent="Parallax2D" unique_id=550715790]
+position = Vector2(14211, -2430.5)
+scale = Vector2(5.684259, 5.684259)
+texture = ExtResource("1_4vge2")
+
+[node name="CityBackground2" type="Sprite2D" parent="Parallax2D" unique_id=746600841]
+position = Vector2(42632.004, -2430.5)
+scale = Vector2(5.684259, 5.684259)
+texture = ExtResource("1_4vge2")
+
+[node name="obsticles" type="Parallax2D" parent="." unique_id=136787776]
+script = ExtResource("3_04qyp")
+
+[node name="obsticles" type="Area2D" parent="obsticles" unique_id=1617508787]
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="obsticles/obsticles" unique_id=1321550733]
+position = Vector2(9302, -701.57666)
+shape = SubResource("RectangleShape2D_4vge2")
+
+[node name="Platform3" type="Sprite2D" parent="obsticles/obsticles" unique_id=664517185]
+position = Vector2(9321.109, -766.57666)
+rotation = -1.577172
+texture = ExtResource("1_6e84v")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="obsticles/obsticles" unique_id=2057524468]
+position = Vector2(12179, -42)
+rotation = 1.5698047
+shape = SubResource("RectangleShape2D_4vge2")
+
+[node name="Platform4" type="Sprite2D" parent="obsticles/obsticles" unique_id=730004074]
+position = Vector2(12246.952, -23.942017)
+rotation = -0.0073673725
+texture = ExtResource("1_6e84v")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="obsticles/obsticles" unique_id=1807027651]
+position = Vector2(16061, -1111)
+rotation = 1.5698047
+shape = SubResource("RectangleShape2D_4vge2")
+
+[node name="Platform5" type="Sprite2D" parent="obsticles/obsticles" unique_id=355135345]
+position = Vector2(16117.952, -1086.942)
+rotation = -0.0073673725
+texture = ExtResource("1_6e84v")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="obsticles/obsticles" unique_id=1953244529]
+position = Vector2(16099, 524)
+rotation = 1.5698047
+shape = SubResource("RectangleShape2D_4vge2")
+
+[node name="Platform6" type="Sprite2D" parent="obsticles/obsticles" unique_id=1344794245]
+position = Vector2(16149.952, 548.058)
+rotation = -0.0073673725
+texture = ExtResource("1_6e84v")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="obsticles/obsticles" unique_id=1581470791]
+position = Vector2(20144, -133)
+rotation = 1.5698047
+shape = SubResource("RectangleShape2D_4vge2")
+
+[node name="Platform7" type="Sprite2D" parent="obsticles/obsticles" unique_id=413449586]
+position = Vector2(20200.953, -103.94202)
+rotation = -0.0073673725
+texture = ExtResource("1_6e84v")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="obsticles/obsticles" unique_id=1736691548]
+position = Vector2(24992, 531)
+rotation = 1.5698047
+shape = SubResource("RectangleShape2D_4vge2")
+
+[node name="Platform8" type="Sprite2D" parent="obsticles/obsticles" unique_id=168513849]
+position = Vector2(25037.953, 549.058)
+rotation = -0.0073673725
+texture = ExtResource("1_6e84v")
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="obsticles/obsticles" unique_id=2140564854]
+position = Vector2(28470.002, -423.00003)
+rotation = 1.5698047
+shape = SubResource("RectangleShape2D_4vge2")
+
+[node name="Platform9" type="Sprite2D" parent="obsticles/obsticles" unique_id=331724576]
+position = Vector2(28537.953, -404.94202)
+rotation = -0.0073673725
+texture = ExtResource("1_6e84v")
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="obsticles/obsticles" unique_id=1670182381]
+position = Vector2(31604.664, -613.72595)
+rotation = -0.011069775
+shape = SubResource("RectangleShape2D_4vge2")
+
+[node name="Platform10" type="Sprite2D" parent="obsticles/obsticles" unique_id=1292277291]
+position = Vector2(31622.664, -678.72595)
+rotation = -1.5882418
+texture = ExtResource("1_6e84v")
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="obsticles/obsticles" unique_id=695163676]
+position = Vector2(37775.004, -41)
+rotation = 1.5876303
+shape = SubResource("RectangleShape2D_4vge2")
+
+[node name="Platform11" type="Sprite2D" parent="obsticles/obsticles" unique_id=150644749]
+position = Vector2(37850, -20)
+rotation = 0.010458231
+texture = ExtResource("1_6e84v")
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="obsticles/obsticles" unique_id=1393706542]
+position = Vector2(42074, 543)
+rotation = 1.5876303
+shape = SubResource("RectangleShape2D_4vge2")
+
+[node name="Platform12" type="Sprite2D" parent="obsticles/obsticles" unique_id=97589123]
+position = Vector2(42136.594, 567.0102)
+rotation = 0.010458231
+texture = ExtResource("1_6e84v")
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="obsticles/obsticles" unique_id=711656777]
+position = Vector2(45710.504, -2275.7163)
+rotation = 0.0069020987
+shape = SubResource("RectangleShape2D_4vge2")
+
+[node name="Platform13" type="Sprite2D" parent="obsticles/obsticles" unique_id=53635143]
+position = Vector2(45728.504, -2340.7158)
+rotation = -1.57027
+texture = ExtResource("1_6e84v")
+
+[node name="CollisionShape2D14" type="CollisionShape2D" parent="obsticles/obsticles" unique_id=437834349]
+position = Vector2(45655, 549)
+rotation = 1.5876303
+shape = SubResource("RectangleShape2D_4vge2")
+
+[node name="Platform14" type="Sprite2D" parent="obsticles/obsticles" unique_id=594712372]
+position = Vector2(45728.594, 567.0102)
+rotation = 0.010458231
+texture = ExtResource("1_6e84v")
+
+[node name="CollisionShape2D15" type="CollisionShape2D" parent="obsticles/obsticles" unique_id=1023305693]
+position = Vector2(48578, -96)
+rotation = 1.5876303
+shape = SubResource("RectangleShape2D_4vge2")
+
+[node name="Platform15" type="Sprite2D" parent="obsticles/obsticles" unique_id=835726039]
+position = Vector2(48640.594, -65.98981)
+rotation = 0.010458231
+texture = ExtResource("1_6e84v")
+
+[node name="CollisionShape2D16" type="CollisionShape2D" parent="obsticles/obsticles" unique_id=1804996202]
+position = Vector2(52172.004, -38)
+rotation = 1.5876303
+shape = SubResource("RectangleShape2D_4vge2")
+
+[node name="Platform16" type="Sprite2D" parent="obsticles/obsticles" unique_id=88781687]
+position = Vector2(52217.594, -7.989807)
+rotation = 0.010458231
+texture = ExtResource("1_6e84v")
+
+[node name="CharacterBody2D" parent="." unique_id=414500626 instance=ExtResource("2_4dvvg")]
+position = Vector2(972, 289)
+
+[node name="Camera2D2" type="Camera2D" parent="." unique_id=1224298717]
+position = Vector2(4122, -1535)
+zoom = Vector2(0.15, 0.15)
+limit_enabled = false
+limit_left = -9985192
+limit_top = -9999659
+limit_right = 10014808
+limit_bottom = 997
+
+[node name="floor" type="StaticBody2D" parent="." unique_id=2003801997]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="floor" unique_id=593781833]
+position = Vector2(14227.25, 702.5)
+shape = SubResource("RectangleShape2D_rnjyy")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="floor" unique_id=618174588]
+position = Vector2(7975, -1119)
+shape = SubResource("RectangleShape2D_hh0fu")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="floor" unique_id=1835306102]
+position = Vector2(321, -1117)
+shape = SubResource("RectangleShape2D_hh0fu")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2093306333]
+position = Vector2(28421, -1405)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=693687212]
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=1746907417]
+layout_mode = 3
+anchor_left = 0.24200001
+anchor_top = -5.6540003
+anchor_right = 6.82
+anchor_bottom = 1.1650001
+offset_left = 0.2159729
+offset_top = -0.20776367
+offset_right = -4130.756
+offset_bottom = -2408.92
+
+[node name="Label" type="Label" parent="CanvasLayer/Control" unique_id=1588312847]
+layout_mode = 0
+offset_left = -278.0
+offset_top = 3642.0
+offset_right = 3306.0
+offset_bottom = 4874.0
+theme_override_font_sizes/font_size = 104
+text = "Score : "
+script = ExtResource("6_j7wrs")
+
+[connection signal="body_entered" from="obsticles/obsticles" to="CharacterBody2D" method="_on_obsticles_body_entered"]
+[connection signal="body_exited" from="obsticles/obsticles" to="CharacterBody2D" method="_on_obsticles_body_exited"]
