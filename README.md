@@ -15,7 +15,7 @@ Future plans are:
 
 
 all assets made by me.
-
+Game coded through GODOT
 
 Play my game at:
 - ( https://fir3zombie.itch.io/run ) -
@@ -24,7 +24,10 @@ Play my game at:
 - preferably full screen it for better enjoyment while playing.
 
 game inspiration from Extreme Pamplona 
-Free flash game I use to play.
+Free flash game I use to play. Felt like making my own version of it so im working on it here.
 <img width="1178" height="365" alt="image" src="https://github.com/user-attachments/assets/e71e7506-8e44-4c9d-805c-369fa8ee677f" />
 
 Thank you for checking it out.
+
+Game unfinished so enjoy what is currently here.
+Have fun!
