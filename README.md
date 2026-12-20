@@ -3,6 +3,10 @@
 Cool little side scroller. 
 A,W,S,D S slides, W jumps, A and D moves left and right
 
+There are objects in the way that you must evade, if you fail to do so you will "stumble" and you will lose 100 points 
+later on i plan on adding a thing that you run away from and by hitting an obstacle you will slow down and it will begin to catch up. This will be the main objective of the game.
+To survive as long as possible from the creature. I might make it so that its level based and not an infinite runner, it depends.
+
 Future plans are:
 - to make the levels more randomized
 - add new levels
