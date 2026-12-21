@@ -204,6 +204,7 @@ func _on_obsticles_body_entered(body: Node2D) -> void:
 		stumble = true
 		if Global.score > 100:
 			Global.score -= 100
+
 		elif Global.score <= 100:
 			Global.score = 0
 		print("player entered obsticle area")
