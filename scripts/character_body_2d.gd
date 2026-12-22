@@ -4,7 +4,11 @@ extends CharacterBody2D
 var SPEED = 1500
 var JUMP_VELOCITY = -1500.0
 
-@onready var anim = $AnimatedSprite2D
+@onready var anim = $conner
+
+@onready var anim1 = $Ben
+
+
 @onready var timer = $slide_timer
 @onready var slide_HB = $slide_hitbox
 @onready var run_HB = $run_hitbox
@@ -23,6 +27,8 @@ var stumble := false
 
 
 
+
+
 func _ready() -> void:
 	slide_HB.disabled = true
 	run_HB.disabled = false
@@ -30,6 +36,9 @@ func _ready() -> void:
 
 
 func _physics_process(_delta: float) -> void:
+	
+	
+	
 	
 	# Add the gravity.
 	if not is_on_floor():
@@ -119,47 +128,95 @@ func _physics_process(_delta: float) -> void:
 	
 # allows the animations to play at their given movents.
 func animation():
-	if can_move == true and not slide and is_on_floor() and stumble == false:
-		anim.play("movement")
-		if direction == 1:
-			anim.flip_h = true
+	if Global.character == "conner":
+		anim1.hide()
+		anim.show()
+		
+		if can_move == true and not slide and is_on_floor() and stumble == false:
+			anim.play("movement")
+			if direction == 1:
+				anim.flip_h = true
 		#changes the direction of the animation if they are running left
-		elif direction == -1:
-			anim.flip_h = false
+			elif direction == -1:
+				anim.flip_h = false
 	
-	if can_move == false and not slide and is_on_floor() and stumble == false:
-		anim.play("idle")
-		if direction == 1:
-			anim.flip_h = true
+		if can_move == false and not slide and is_on_floor() and stumble == false:
+			anim.play("idle")
+			if direction == 1:
+				anim.flip_h = true
 		#changes the direction of the sprite if they are running left
-		elif direction == -1:
-			anim.flip_h = false
+			elif direction == -1:
+				anim.flip_h = false
 	
 	# plays slide animation
-	if slide == true and is_on_floor() and stumble == false:
-		anim.play("slide")
-		if direction == 1:
-			anim.flip_h = true
+		if slide == true and is_on_floor() and stumble == false:
+			anim.play("slide")
+			if direction == 1:
+				anim.flip_h = true
 		#changes the direction of the animation if they are running left
-		elif direction == -1:
-			anim.flip_h = true
-			
+			elif direction == -1:
+				anim.flip_h = false
+				
 	#plays jump animation
-	if not is_on_floor() and stumble == false:
-		anim.play("jump")
-		if direction == 1:
-			anim.flip_h = true
+		if not is_on_floor() and stumble == false:
+			anim.play("jump")
+			if direction == 1:
+				anim.flip_h = true
 		#changes the direction of the animation if they are running left
-		elif direction == -1:
-			anim.flip_h = false
+			elif direction == -1:
+				anim.flip_h = false
 			
 		# plays stumble animation
-	if stumble == true and can_move:
-		anim.play("stumble")
-		anim.flip_h = true
-		print("stumble")
+		if stumble == true and can_move:
+			anim.play("stumble")
+			anim.flip_h = true
+			print("stumble")
+			
+	elif Global.character == "ben":
+		anim.hide()
+		anim1.show()
+		
+		if can_move == true and not slide and is_on_floor() and stumble == false:
+			anim1.play("movement")
+			if direction == 1:
+				anim1.flip_h = true
+		#changes the direction of the animation if they are running left
+			elif direction == -1:
+				anim1.flip_h = false
 	
+		if can_move == false and not slide and is_on_floor() and stumble == false:
+			anim1.play("idle")
+			if direction == 1:
+				anim1.flip_h = true
+		#changes the direction of the sprite if they are running left
+			elif direction == -1:
+				anim1.flip_h = false
 	
+	# plays slide animation
+		if slide == true and is_on_floor() and stumble == false:
+			anim1.play("slide")
+			if direction == 1:
+				anim1.flip_h = false
+		#changes the direction of the animation if they are running left
+			elif direction == -1:
+				anim1.flip_h = true
+				
+	#plays jump animation
+		if not is_on_floor() and stumble == false:
+			anim1.play("jump")
+			if direction == 1:
+				anim1.flip_h = true
+		#changes the direction of the animation if they are running left
+			elif direction == -1:
+				anim1.flip_h = false
+			
+		# plays stumble animation
+		if stumble == true and can_move:
+			anim1.play("stumble")
+			anim1.flip_h = true
+			print("stumble")
+	
+
 	
 # gives the player a method allowing me to set up slowing objects more easily.
 func player():

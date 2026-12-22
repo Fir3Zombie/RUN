@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://2mbqx0ny7c25"]
+
+[ext_resource type="Script" uid="uid://ivk1kyny264j" path="res://scenes/player_select.gd" id="1_6qhff"]
+
+[node name="player_select" type="Node2D" unique_id=1584937213]
+script = ExtResource("1_6qhff")
+
+[node name="Control" type="Control" parent="." unique_id=316292270]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="conner" type="Button" parent="Control" unique_id=841372073]
+layout_mode = 0
+offset_left = 610.0
+offset_top = 79.0
+offset_right = 841.0
+offset_bottom = 224.0
+text = "CONNER"
+
+[node name="ben" type="Button" parent="Control" unique_id=917768858]
+layout_mode = 0
+offset_left = 124.0
+offset_top = 79.0
+offset_right = 395.0
+offset_bottom = 207.0
+text = "BEN"
+
+[connection signal="pressed" from="Control/conner" to="." method="_on_conner_pressed"]
+[connection signal="pressed" from="Control/ben" to="." method="_on_ben_pressed"]

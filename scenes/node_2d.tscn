@@ -5,18 +5,19 @@
 [ext_resource type="Texture2D" uid="uid://ddyb4yltkhb7v" path="res://sprites/platform.png" id="1_6e84v"]
 [ext_resource type="PackedScene" uid="uid://eq87j816vrb7" path="res://scenes/character_body_2d.tscn" id="2_4dvvg"]
 [ext_resource type="Script" uid="uid://cc5w2qv2m34lt" path="res://scripts/obsticles_2.gd" id="3_04qyp"]
-[ext_resource type="Script" uid="uid://wfo5vdnb8uo5" path="res://scenes/label.gd" id="6_j7wrs"]
+[ext_resource type="Script" uid="uid://wfo5vdnb8uo5" path="res://scripts/label.gd" id="6_j7wrs"]
+[ext_resource type="PackedScene" uid="uid://yq1ysw41vom2" path="res://scenes/pause_menu.tscn" id="7_fws66"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4vge2"]
 size = Vector2(422, 1506)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rnjyy"]
-size = Vector2(28451.5, 139)
+size = Vector2(7965.5, 139)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hh0fu"]
 size = Vector2(695.75, 3495)
 
-[node name="Node2D" type="Node2D" unique_id=1155000812]
+[node name="skylines" type="Node2D" unique_id=1155000812]
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=532636380]
 script = ExtResource("1_04qyp")
@@ -190,7 +191,7 @@ limit_bottom = 997
 [node name="floor" type="StaticBody2D" parent="." unique_id=2003801997]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="floor" unique_id=593781833]
-position = Vector2(14227.25, 702.5)
+position = Vector2(3984.25, 702.5)
 shape = SubResource("RectangleShape2D_rnjyy")
 
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="floor" unique_id=618174588]
@@ -226,6 +227,8 @@ offset_bottom = 4874.0
 theme_override_font_sizes/font_size = 104
 text = "Score : "
 script = ExtResource("6_j7wrs")
+
+[node name="pause_menu" parent="." unique_id=851141380 instance=ExtResource("7_fws66")]
 
 [connection signal="body_entered" from="obsticles/obsticles" to="CharacterBody2D" method="_on_obsticles_body_entered"]
 [connection signal="body_exited" from="obsticles/obsticles" to="CharacterBody2D" method="_on_obsticles_body_exited"]

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://c7nwtgpa5pc2h"]
+
+[ext_resource type="Texture2D" uid="uid://bfe15fosbjbf2" path="res://sprites/City Background.png" id="1_h1ldm"]
+[ext_resource type="Script" uid="uid://bhx6u5rho1wkb" path="res://scenes/map_select.gd" id="1_nqqve"]
+
+[node name="map_select" type="Node2D" unique_id=1903108893]
+script = ExtResource("1_nqqve")
+
+[node name="Control" type="Control" parent="." unique_id=1952694721]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="skylines" type="Button" parent="Control" unique_id=45942291]
+z_index = 1
+layout_mode = 0
+offset_left = 42.0
+offset_top = 122.00001
+offset_right = 489.0
+offset_bottom = 219.0
+
+[node name="CityBackground" type="Sprite2D" parent="Control/skylines" unique_id=50226457]
+z_index = -1
+position = Vector2(224.00003, 47.99996)
+scale = Vector2(0.08935146, 0.08935165)
+texture = ExtResource("1_h1ldm")
+
+[connection signal="pressed" from="Control/skylines" to="." method="_on_skylines_pressed"]

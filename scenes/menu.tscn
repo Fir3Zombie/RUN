@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://cacnkrnabysdo"]
+
+[ext_resource type="Script" uid="uid://ckyxvtlout7gf" path="res://scripts/menu.gd" id="1_yqeox"]
+
+[node name="menu" type="Node2D" unique_id=680731503]
+script = ExtResource("1_yqeox")
+
+[node name="Control" type="Control" parent="." unique_id=121235822]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="Label" type="Label" parent="Control" unique_id=1392376317]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -140.5
+offset_right = 140.5
+offset_bottom = 157.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 115
+text = "RUN!"
+
+[node name="start" type="Button" parent="Control" unique_id=2027625395]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.28800002
+anchor_top = 0.284
+anchor_right = 0.712
+anchor_bottom = 0.716
+offset_left = 0.2239685
+offset_top = -0.03201294
+offset_right = -0.22399902
+offset_bottom = 0.031982422
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 199
+text = "PLAY"
+
+[connection signal="pressed" from="Control/start" to="." method="_on_start_pressed"]

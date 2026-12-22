@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://yq1ysw41vom2"]
+
+[ext_resource type="Script" uid="uid://y86qkly3vey6" path="res://scripts/pause_menu.gd" id="1_n87rw"]
+
+[node name="pause_menu" type="CanvasLayer" unique_id=851141380]
+script = ExtResource("1_n87rw")
+
+[node name="pause" type="Button" parent="." unique_id=786510666]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -82.0
+offset_right = 82.0
+offset_bottom = 76.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 49
+text = "PAUSE"
+
+[node name="Control" type="Control" parent="." unique_id=416738091]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Polygon2D" type="Polygon2D" parent="Control" unique_id=1011948290]
+color = Color(0, 0, 0, 0.41960785)
+polygon = PackedVector2Array(0, 0, 0, 648, 1152, 648, 1152, 0)
+
+[node name="unpause" type="Button" parent="Control" unique_id=294893766]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 360.5
+offset_top = 187.0
+offset_right = 751.5
+offset_bottom = 331.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 67
+text = "UNPAUSE"
+
+[node name="menu" type="Button" parent="Control" unique_id=963326276]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 353.0
+offset_top = 331.0
+offset_right = 759.0
+offset_bottom = 475.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 67
+text = "MAIN MENU"
+
+[node name="Label" type="Label" parent="Control" unique_id=1792158808]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 270.5
+offset_right = 841.5
+offset_bottom = 203.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 148
+text = "PAUSED"
+
+[connection signal="pressed" from="pause" to="." method="_on_pause_pressed"]
+[connection signal="pressed" from="Control/unpause" to="." method="_on_unpause_pressed"]
+[connection signal="pressed" from="Control/menu" to="." method="_on_menu_pressed"]

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://cl0rfebpql0t4"]
 
-[ext_resource type="Script" uid="uid://cl1580juh2h26" path="res://parallax_2d.gd" id="1_2nij2"]
-[ext_resource type="Texture2D" uid="uid://6krm0bl7b41c" path="res://sprites/idle.png" id="1_coq8p"]
-[ext_resource type="Texture2D" uid="uid://cc12hjwd3liej" path="res://sprites/jump.png" id="2_2nij2"]
+[ext_resource type="Script" uid="uid://cl1580juh2h26" path="res://scripts/parallax_2d (2).gd" id="1_2nij2"]
+[ext_resource type="Texture2D" uid="uid://f03bksajgakb" path="res://sprites/idle.png" id="1_coq8p"]
+[ext_resource type="Texture2D" uid="uid://bp1uwyf6yguix" path="res://sprites/jump.png" id="2_2nij2"]
 [ext_resource type="Texture2D" uid="uid://ddyb4yltkhb7v" path="res://sprites/platform.png" id="3_7cbxl"]
 [ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://sprites/icon.svg" id="4_8pr8v"]
 
