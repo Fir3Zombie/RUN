@@ -1,6 +1,10 @@
 [gd_scene format=3 uid="uid://2mbqx0ny7c25"]
 
 [ext_resource type="Script" uid="uid://ivk1kyny264j" path="res://scenes/player_select.gd" id="1_6qhff"]
+[ext_resource type="Texture2D" uid="uid://dj83l4b6gb66c" path="res://sprites/Idle1.png" id="2_iu05h"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_yokua"]
+load_path = "res://.godot/imported/idle.png-2bb6bd08d29b8539c78032eab47da2bf.ctex"
 
 [node name="player_select" type="Node2D" unique_id=1584937213]
 script = ExtResource("1_6qhff")
@@ -11,21 +15,29 @@ anchors_preset = 0
 offset_right = 1152.0
 offset_bottom = 648.0
 
+[node name="Idle" type="Sprite2D" parent="Control" unique_id=1312485853]
+position = Vector2(-780, 944)
+scale = Vector2(0.564892, 0.564892)
+texture = SubResource("CompressedTexture2D_yokua")
+
 [node name="conner" type="Button" parent="Control" unique_id=841372073]
 layout_mode = 0
-offset_left = 610.0
-offset_top = 79.0
-offset_right = 841.0
-offset_bottom = 224.0
-text = "CONNER"
+offset_left = 124.0
+offset_top = 129.0
+offset_right = 325.0
+offset_bottom = 532.0
+
+[node name="Idle1" type="Sprite2D" parent="Control" unique_id=168637212]
+position = Vector2(920, 339)
+scale = Vector2(0.3546875, 0.35468754)
+texture = ExtResource("2_iu05h")
 
 [node name="ben" type="Button" parent="Control" unique_id=917768858]
-layout_mode = 0
-offset_left = 124.0
-offset_top = 79.0
-offset_right = 395.0
-offset_bottom = 207.0
-text = "BEN"
+layout_mode = 1
+offset_left = 811.0
+offset_top = 129.0
+offset_right = 1012.0
+offset_bottom = 532.0
 
 [connection signal="pressed" from="Control/conner" to="." method="_on_conner_pressed"]
 [connection signal="pressed" from="Control/ben" to="." method="_on_ben_pressed"]
