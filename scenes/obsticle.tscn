@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://ra7o061eu644"]
+
+[ext_resource type="Script" uid="uid://deqmqt3416xix" path="res://scenes/obsticle.gd" id="1_8ss72"]
+[ext_resource type="Texture2D" uid="uid://ddyb4yltkhb7v" path="res://sprites/platform.png" id="2_mime0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8ss72"]
+size = Vector2(1484, 445)
+
+[node name="obsticle" type="StaticBody2D" unique_id=1291494716]
+script = ExtResource("1_8ss72")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1526108909]
+position = Vector2(882, 93.5)
+shape = SubResource("RectangleShape2D_8ss72")
+
+[node name="Platform" type="Sprite2D" parent="." unique_id=1479605743]
+position = Vector2(942, 114)
+texture = ExtResource("2_mime0")

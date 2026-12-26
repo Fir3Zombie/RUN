@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://cfbiyepxuhmds"]
+
+[ext_resource type="Script" uid="uid://bhstqkyycubc2" path="res://scripts/parallax_2d.gd" id="1_04qyp"]
+[ext_resource type="Texture2D" uid="uid://bfe15fosbjbf2" path="res://sprites/City Background.png" id="1_4vge2"]
+[ext_resource type="PackedScene" uid="uid://eq87j816vrb7" path="res://scenes/character_body_2d.tscn" id="2_4dvvg"]
+[ext_resource type="Script" uid="uid://rn716m43csm5" path="res://scenes/end.gd" id="6_fws66"]
+[ext_resource type="Script" uid="uid://wfo5vdnb8uo5" path="res://scripts/label.gd" id="6_j7wrs"]
+[ext_resource type="PackedScene" uid="uid://yq1ysw41vom2" path="res://scenes/pause_menu.tscn" id="7_fws66"]
+[ext_resource type="Script" uid="uid://bd3acrkfb7iwe" path="res://scenes/marker_2d.gd" id="7_hh0fu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rnjyy"]
+size = Vector2(7965.5, 139)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hh0fu"]
+size = Vector2(695.75, 3495)
+
+[node name="skylines" type="Node2D" unique_id=1155000812]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=532636380]
+script = ExtResource("1_04qyp")
+
+[node name="CityBackground" type="Sprite2D" parent="Parallax2D" unique_id=550715790]
+position = Vector2(14211, -2430.5)
+scale = Vector2(5.684259, 5.684259)
+texture = ExtResource("1_4vge2")
+
+[node name="CityBackground2" type="Sprite2D" parent="Parallax2D" unique_id=746600841]
+position = Vector2(42632.004, -2430.5)
+scale = Vector2(5.684259, 5.684259)
+texture = ExtResource("1_4vge2")
+
+[node name="CharacterBody2D" parent="." unique_id=414500626 instance=ExtResource("2_4dvvg")]
+position = Vector2(972, 289)
+
+[node name="Camera2D2" type="Camera2D" parent="." unique_id=1224298717]
+position = Vector2(4122, -1535)
+zoom = Vector2(0.15, 0.15)
+limit_enabled = false
+limit_left = -9985192
+limit_top = -9999659
+limit_right = 10014808
+limit_bottom = 997
+
+[node name="floor" type="StaticBody2D" parent="." unique_id=2003801997]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="floor" unique_id=593781833]
+position = Vector2(3984.25, 702.5)
+shape = SubResource("RectangleShape2D_rnjyy")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="floor" unique_id=618174588]
+position = Vector2(7975, -1119)
+shape = SubResource("RectangleShape2D_hh0fu")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="floor" unique_id=1835306102]
+position = Vector2(321, -1117)
+shape = SubResource("RectangleShape2D_hh0fu")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2093306333]
+position = Vector2(28421, -1405)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=693687212]
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=1746907417]
+layout_mode = 3
+anchor_left = 0.24200001
+anchor_top = -5.6540003
+anchor_right = 6.82
+anchor_bottom = 1.1650001
+offset_left = 0.2159729
+offset_top = -0.20776367
+offset_right = -4130.756
+offset_bottom = -2408.92
+
+[node name="Label" type="Label" parent="CanvasLayer/Control" unique_id=1588312847]
+layout_mode = 0
+offset_left = -278.0
+offset_top = 3642.0
+offset_right = 3306.0
+offset_bottom = 4874.0
+theme_override_font_sizes/font_size = 104
+text = "Score : "
+script = ExtResource("6_j7wrs")
+
+[node name="pause_menu" parent="." unique_id=851141380 instance=ExtResource("7_fws66")]
+
+[node name="end" type="Area2D" parent="." unique_id=803640134]
+script = ExtResource("6_fws66")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="end" unique_id=1170207124]
+position = Vector2(321, -1117)
+shape = SubResource("RectangleShape2D_hh0fu")
+
+[node name="Spawner" type="Marker2D" parent="." unique_id=1300792644]
+position = Vector2(8323, -1156)
+script = ExtResource("7_hh0fu")
+obsticles = null
